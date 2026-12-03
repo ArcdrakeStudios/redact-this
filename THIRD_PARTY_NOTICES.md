@@ -24,7 +24,7 @@ Playwright is pinned in package-lock.json for browser regression tests and is li
 
 ## Local PDF libraries
 
-PDF.js 6.4.299 (Mozilla contributors), Apache-2.0; see dist/vendor/pdfjs/LICENSE.
+PDF.js 6.5.438 (Mozilla contributors), Apache-2.0; see dist/vendor/pdfjs/LICENSE.
 Its distributed rendering resources retain upstream notices.
 pdf-lib 1.17.1 (Andrew Dillon), MIT; see dist/vendor/pdf-lib/LICENSE.md.
 The pdf-lib bundle includes @pdf-lib/standard-fonts, @pdf-lib/upng, pako and tslib.

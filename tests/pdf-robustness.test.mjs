@@ -27,7 +27,7 @@ async function withParsed(bytes, callback) {
 }
 
 test('geometry agrees with installed PDF.js for cropped negative origins, fractional UserUnit and quarter turns', async () => {
-  assert.equal(pdfjs.version, '6.4.299');
+  assert.equal(pdfjs.version, '6.5.438');
   const source = await PDFDocument.create();
   for (const userUnit of [0.5,1,2]) for (const angle of [0,90,180,270]) {
     const page = source.addPage([300,400]);

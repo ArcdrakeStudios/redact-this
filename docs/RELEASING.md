@@ -22,7 +22,7 @@ The output in `artifacts/release/` contains:
 - `index.html`, `style.css`, `app.js`, `i18n.js`, `i18n-messages.js`, `image.js`,
   `regions.js`, `pdf.js`, `pdf-geometry.js`, `pdf-resources.js`, `sample.js`,
   `product-feedback.js` and both `shared/measurement-*.mjs` modules
-- Pinned local PDF.js 6.4.299 module and worker, recursively copied CMaps,
+- Pinned local PDF.js 6.5.438 module and worker, recursively copied CMaps,
   standard fonts, ICC profiles, decoder resources and their licence notices
 - pdf-lib 1.17.1 browser module and licence
 - `LICENSE` and `THIRD_PARTY_NOTICES.md`
